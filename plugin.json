@@ -1,0 +1,13 @@
+{
+  "name": "tidegrid-theme",
+  "displayName": "Tidegrid Theme",
+  "version": "3.0.0",
+  "description": "Sumi Pond edition — paired Zen charcoal-ink Dark & washi-paper Light themes with vermilion koi accents and slow-gliding animated ASCII fish (Goldfish, Kohaku Koi, Blue Tang, Calico Koi, Reef Fish) on a crisp squared grid.",
+  "author": {
+    "name": "PrinceMakhansa",
+    "url": "https://github.com/PrinceMakhansa"
+  },
+  "homepage": "https://github.com/PrinceMakhansa/tidegrid-antigravity-theme",
+  "repository": "https://github.com/PrinceMakhansa/tidegrid-antigravity-theme",
+  "logo": "assets/logo.svg"
+}
