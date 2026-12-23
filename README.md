@@ -57,6 +57,19 @@ git clone https://github.com/PrinceMakhansa/tidegrid-antigravity-theme.git "$env
 
 ---
 
+## Antigravity CLI (`agy`) Installation
+
+Import the matching **Sumi Pond** native CLI color schemes (`cli/tidegrid-dark.json` and `cli/tidegrid-light.json`) directly from GitHub inside `agy`:
+
+```text
+/theme import https://github.com/PrinceMakhansa/tidegrid-antigravity-theme/blob/main/cli/tidegrid-dark.json
+/theme import https://github.com/PrinceMakhansa/tidegrid-antigravity-theme/blob/main/cli/tidegrid-light.json
+```
+
+Then run `/theme` (or `/config` → **Color Scheme**) to pick **Tidegrid Dark**, **Tidegrid Light**, or **adaptive** (see `cli/settings-snippet.json`).
+
+---
+
 ## Color Palette
 
 | Token | Dark (`tidegrid-dark`) | Light (`tidegrid-light`) |
